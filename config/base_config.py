@@ -18,6 +18,13 @@
 # 使用本代码即表示您同意遵守上述原则和LICENSE中的所有条款。
 
 # Basic configuration
+from .zhihu_config import *
+from .tieba_config import *
+from .weibo_config import *
+from .ks_config import *
+from .dy_config import *
+from .xhs_config import *
+from .bilibili_config import *
 PLATFORM = "xhs"  # Platform, xhs | dy | ks | bili | wb | tieba | zhihu
 
 # 是否使用海外版小红书 (rednote.com)
@@ -28,7 +35,8 @@ KEYWORDS = "编程副业,编程兼职"  # Keyword search configuration, separate
 LOGIN_TYPE = "qrcode"  # qrcode or phone or cookie
 COOKIES = ""
 CRAWLER_TYPE = (
-    "search"  # Crawling type, search (keyword search) | detail (post details) | creator (creator homepage data)
+    # Crawling type, search (keyword search) | detail (post details) | creator (creator homepage data)
+    "search"
 )
 # Whether to enable IP proxy
 ENABLE_IP_PROXY = False
@@ -139,11 +147,3 @@ CRAWLER_MAX_SLEEP_SEC = 2
 # 是否禁用 SSL 证书验证。仅在使用企业代理、Burp Suite、mitmproxy 等会注入自签名证书的中间人代理时设为 True。
 # 警告：禁用 SSL 验证将使所有流量暴露于中间人攻击风险，请勿在生产环境中开启。
 DISABLE_SSL_VERIFY = False
-
-from .bilibili_config import *
-from .xhs_config import *
-from .dy_config import *
-from .ks_config import *
-from .weibo_config import *
-from .tieba_config import *
-from .zhihu_config import *
